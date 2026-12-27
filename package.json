@@ -5,11 +5,12 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js",
-    "worker": "node src/workers/dispatch.worker.js",
-    "test": "jest"
-  },
+  "dev": "nodemon src/server.js",
+  "start": "node src/server.js",
+  "worker": "node src/workers/dispatch.worker.js",
+  "test": "jest",
+  "build": "prisma generate --config prisma7.config.ts"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
